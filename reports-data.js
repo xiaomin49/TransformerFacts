@@ -2,6 +2,11 @@
 window.TF_DATA = {
   "weekly": [
     {
+      "date": "2026-12-07",
+      "title": "AI 应用生态周报 2026-12-07",
+      "file": "reports/ai-weekly-2026-12-07.html"
+    },
+    {
       "date": "2026-11-30",
       "title": "AI 应用生态周报 2026-11-30",
       "file": "reports/ai-weekly-2026-11-30.html"
